@@ -48,7 +48,7 @@ const LoginForm = () => {
     <div className="bg-gradient-to-r from-purple-500 via-indigo-500 to-blue-500 min-h-screen flex items-center justify-center relative">
       <div className="absolute top-10 text-center animate-bounce z-10 px-4 md:px-0">
         <h1 className="text-white text-3xl md:text-5xl font-extrabold tracking-wider drop-shadow-lg">
-          Welcome to <span className="text-yellow-400">KnackX</span>
+          Welcome to <span className="text-yellow-400">Tech-Neoxys</span>
         </h1>
         <p className="text-white text-sm md:text-lg mt-2">
           Unlock your potential with us 🚀
@@ -56,7 +56,7 @@ const LoginForm = () => {
       </div>
       <div className="relative bg-white rounded-xl shadow-2xl p-6 w-11/12 max-w-md z-20 mt-20 md:mt-0">
         <h2 className="text-2xl md:text-4xl font-extrabold text-gray-800 text-center mb-6">
-          Log in to <span className="text-indigo-600">KnackX</span>
+          Log in to <span className="text-indigo-600">Tech-Neoxys</span>
         </h2>
         {loadingMessage && (
           <div className="mb-4 text-yellow-500 text-center font-semibold">
@@ -128,7 +128,7 @@ const LoginForm = () => {
       </div>
       <div className="absolute bottom-10 text-center text-white animate-pulse z-10 px-4 md:px-0">
         <p>
-          Experience the best with <span className="font-bold">KnackX</span>!
+          Experience the best-projects with <span className="font-bold">Tech-Neoxys</span>!
         </p>
       </div>
     </div>

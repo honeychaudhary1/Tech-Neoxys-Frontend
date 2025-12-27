@@ -37,7 +37,7 @@ const Navbar = () => {
               src="/KnackX Logo.png"
               alt="Logo"
             />
-            <h1 className="text-2xl font-bold text-indigo-400">KnackX</h1>
+            <h1 className="text-2xl font-bold text-indigo-400">Tech-Neoxys</h1>
           </div>
           <img
             className="h-10 w-10 rounded-full border-2 border-indigo-400"

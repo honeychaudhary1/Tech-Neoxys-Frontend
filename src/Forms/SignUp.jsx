@@ -49,7 +49,7 @@ const SignUp = () => {
   return (
     <div className="bg-gradient-to-br from-blue-500 via-purple-600 to-pink-500 min-h-screen flex flex-col items-center justify-center">
       <div className="text-center mb-8 animate-fadeIn">
-        <h1 className="text-5xl font-extrabold text-white mb-4">Welcome to KnackX 🌟</h1>
+        <h1 className="text-5xl font-extrabold text-white mb-4">Welcome to Tech-Neoxys🌟</h1>
         <p className="text-lg text-gray-100">
           Unlock your potential by signing up today. Let's start your journey with us!
         </p>
